@@ -1,1 +1,1 @@
-[https://github.com/qwep-ru/api-client/wiki](https://github.com/qwep-ru/api-client/wiki)
+Документация доступна по адресу: [https://github.com/qwep-ru/api-client/wiki](https://github.com/qwep-ru/api-client/wiki)
